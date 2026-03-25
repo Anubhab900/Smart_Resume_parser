@@ -1,0 +1,134 @@
+2026-03-05 00:48:44,042 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 00:48:56,606 - INFO - Sent: hi
+2026-03-05 00:49:05,519 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 00:49:11,695 - INFO - Received: ashley has joined the chat!
+2026-03-05 00:49:19,049 - INFO - Sent: yo
+2026-03-05 00:49:19,066 - INFO - Received: ashley: yo
+2026-03-05 00:49:31,229 - INFO - Sent: whatsup
+2026-03-05 00:49:31,229 - INFO - Received: Anu: whatsup
+2026-03-05 00:50:34,482 - INFO - Sent: /mute
+2026-03-05 00:50:34,486 - INFO - ashley has been muted.
+2026-03-05 00:50:34,511 - INFO - Received: ashley: /mute
+2026-03-05 00:50:40,679 - INFO - Sent: gd
+2026-03-05 00:50:40,680 - INFO - Received: ashley: gd
+2026-03-05 00:50:54,734 - INFO - Received: ashley has left the chat.
+2026-03-05 01:05:33,261 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:06:38,969 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:06:50,305 - INFO - Sent: hi
+2026-03-05 01:06:57,640 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:07:04,602 - INFO - Received: Quert has joined the chat!
+2026-03-05 01:07:11,192 - INFO - Sent: yo
+2026-03-05 01:07:11,210 - INFO - Received: Quert: yo
+2026-03-05 01:08:16,995 - INFO - Sent: /mute
+2026-03-05 01:08:16,998 - INFO - Quert has been muted.
+2026-03-05 01:08:17,021 - INFO - Received: Quert: /mute
+2026-03-05 01:08:22,855 - INFO - Sent: hj
+2026-03-05 01:08:22,875 - INFO - Received: Quert: hj
+2026-03-05 01:08:53,465 - INFO - Received: Quert has left the chat.
+2026-03-05 01:11:15,374 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:15:29,562 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:15:43,128 - INFO - Sent: hi
+2026-03-05 01:15:54,180 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:15:58,010 - INFO - Received: eges has joined the chat!
+2026-03-05 01:16:05,755 - INFO - Sent: ghh
+2026-03-05 01:16:05,756 - INFO - Received: eges: ghh
+2026-03-05 01:16:08,155 - INFO - Received: eges has left the chat.
+2026-03-05 01:16:47,121 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:17:19,292 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:17:32,836 - INFO - Sent: hello
+2026-03-05 01:18:11,169 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:18:22,690 - INFO - Sent: sgrg
+2026-03-05 01:18:49,621 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:19:25,441 - INFO - Sent: ghjfvd
+2026-03-05 01:23:34,852 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:26:13,229 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:26:29,915 - INFO - Sent: helo
+2026-03-05 01:37:27,906 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:38:49,540 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:42:26,040 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 01:43:36,590 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 02:07:18,731 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 02:07:33,315 - INFO - Sent: hello
+2026-03-05 02:07:51,961 - INFO - Sent: /exit
+2026-03-05 19:55:28,640 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 19:55:43,412 - INFO - Sent: hello
+2026-03-05 19:56:29,157 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 19:56:35,812 - INFO - Received: Ashunto has joined the chat!
+2026-03-05 19:56:42,065 - INFO - Sent: hello
+2026-03-05 19:56:42,080 - INFO - Received: Ashunto: hello
+2026-03-05 19:56:56,699 - INFO - Sent: whats up
+2026-03-05 19:56:56,709 - INFO - Received: Ashunto: whats up
+2026-03-05 19:57:01,209 - INFO - Sent: /mute
+2026-03-05 19:57:01,212 - INFO - Ashunto has been muted.
+2026-03-05 19:57:01,226 - INFO - Received: Ashunto: /mute
+2026-03-05 19:57:09,875 - INFO - Sent: fgr
+2026-03-05 19:57:09,875 - INFO - Received: Ashunto: fgr
+2026-03-05 19:57:31,154 - INFO - Sent: thgh
+2026-03-05 19:57:31,169 - INFO - Received: Anu: thgh
+2026-03-05 21:00:43,637 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:00:58,583 - INFO - Sent: hi
+2026-03-05 21:01:12,536 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:01:17,777 - INFO - Received: KIPO has joined the chat!
+2026-03-05 21:01:25,429 - INFO - Sent: yo
+2026-03-05 21:01:25,445 - INFO - Received: KIPO: yo
+2026-03-05 21:01:42,597 - INFO - Sent: /mute
+2026-03-05 21:01:42,597 - INFO - Anu has been muted by the server.
+2026-03-05 21:01:42,613 - INFO - Received: Anu: /mute
+2026-03-05 21:01:45,145 - INFO - Anu has been muted.
+2026-03-05 21:01:57,144 - INFO - Anu has been unmuted by the server.
+2026-03-05 21:02:04,399 - INFO - Sent: thg
+2026-03-05 21:02:04,399 - INFO - Received: Anu: thg
+2026-03-05 21:02:06,426 - INFO - Anu has been unmuted by the server.
+2026-03-05 21:03:10,717 - INFO - Sent: /mute
+2026-03-05 21:03:10,717 - INFO - KIPO has been muted by the server.
+2026-03-05 21:03:10,733 - INFO - Received: KIPO: /mute
+2026-03-05 21:03:12,816 - INFO - KIPO has been muted.
+2026-03-05 21:03:17,676 - INFO - KIPO has been unmuted by the server.
+2026-03-05 21:03:24,498 - INFO - Received: KIPO has left the chat.
+2026-03-05 21:08:05,373 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:08:17,301 - INFO - Sent: /mute
+2026-03-05 21:08:17,301 - INFO - Anu has been muted by the server.
+2026-03-05 21:08:20,049 - INFO - Anu has been muted.
+2026-03-05 21:09:56,301 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:10:06,929 - INFO - Sent: /mute
+2026-03-05 21:10:06,929 - INFO - Anu has been muted by the server.
+2026-03-05 21:10:09,768 - INFO - Anu has been muted.
+2026-03-05 21:11:17,906 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:11:26,427 - INFO - Sent: hi
+2026-03-05 21:11:31,138 - INFO - Sent: /mute
+2026-03-05 21:11:31,141 - INFO - Anu has been muted by the server.
+2026-03-05 21:11:33,826 - INFO - Anu has been muted.
+2026-03-05 21:12:39,437 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:12:55,734 - INFO - Sent: /mute
+2026-03-05 21:12:55,734 - INFO - Anu has been muted by the server.
+2026-03-05 21:12:57,836 - INFO - Anu has been muted.
+2026-03-05 21:13:02,516 - INFO - Anu has been unmuted by the server.
+2026-03-05 21:13:12,125 - INFO - Sent: hghg
+2026-03-05 21:19:45,509 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:19:56,458 - INFO - Sent: /mute
+2026-03-05 21:19:56,458 - INFO - Anu has been muted.
+2026-03-05 21:20:01,024 - INFO - Anu has been unmuted.
+2026-03-05 21:20:09,118 - INFO - Anu has been unmuted.
+2026-03-05 21:33:22,810 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:33:34,612 - INFO - Sent: /mute
+2026-03-05 21:33:34,623 - INFO - Anu has been muted.
+2026-03-05 21:33:40,909 - INFO - Anu has been unmuted.
+2026-03-05 21:35:31,253 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:35:41,754 - INFO - Sent: /mute
+2026-03-05 21:35:41,756 - INFO - Anu has been muted.
+2026-03-05 21:37:38,166 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:37:52,615 - INFO - Sent: /mute
+2026-03-05 21:37:52,615 - INFO - Anu has been muted.
+2026-03-05 21:41:00,213 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 21:41:09,810 - INFO - Sent: /mute
+2026-03-05 21:41:09,810 - INFO - Anu has been muted.
+2026-03-05 21:41:18,058 - INFO - Anu has been unmuted.
+2026-03-05 21:41:34,249 - INFO - Sent: gjncgj
+2026-03-05 21:41:37,653 - INFO - Anu has been unmuted.
+2026-03-05 23:05:14,987 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 23:05:29,124 - INFO - Sent: hi
+2026-03-05 23:05:32,487 - INFO - Anu has been muted.
+2026-03-05 23:06:57,160 - INFO - Connected to server at 127.0.0.1:5000
+2026-03-05 23:07:06,910 - INFO - Sent: hi
+2026-03-05 23:07:08,615 - INFO - Anu has been muted.
+2026-03-05 23:07:12,065 - INFO - Anu has been unmuted.

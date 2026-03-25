@@ -1,0 +1,109 @@
+2026-03-05 00:48:23,191 - INFO - Server running on 0.0.0.0:5000
+2026-03-05 00:48:23,191 - INFO - Server listening on 0.0.0.0:5000
+2026-03-05 00:48:49,172 - INFO - Anu (('127.0.0.1', 58907)) connected.
+2026-03-05 00:49:11,692 - INFO - ashley (('127.0.0.1', 58911)) connected.
+2026-03-05 00:50:54,723 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 00:50:54,723 - DEBUG - ashley disconnected.
+2026-03-05 00:51:03,972 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 00:51:03,973 - DEBUG - Anu disconnected.
+2026-03-05 01:05:33,267 - INFO -  (('127.0.0.1', 58294)) connected.
+2026-03-05 01:05:33,267 - DEBUG -  disconnected.
+2026-03-05 01:06:43,115 - INFO - Anu (('127.0.0.1', 61880)) connected.
+2026-03-05 01:07:04,599 - INFO - Quert (('127.0.0.1', 61883)) connected.
+2026-03-05 01:08:53,462 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:08:53,462 - DEBUG - Quert disconnected.
+2026-03-05 01:08:57,031 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:08:57,032 - DEBUG - Anu disconnected.
+2026-03-05 01:11:15,452 - INFO -  (('127.0.0.1', 61376)) connected.
+2026-03-05 01:11:15,452 - DEBUG -  disconnected.
+2026-03-05 01:15:34,900 - INFO - ANu (('127.0.0.1', 56092)) connected.
+2026-03-05 01:15:58,008 - INFO - eges (('127.0.0.1', 56100)) connected.
+2026-03-05 01:16:08,152 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:16:08,152 - DEBUG - eges disconnected.
+2026-03-05 01:16:09,887 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:16:09,887 - DEBUG - ANu disconnected.
+2026-03-05 01:16:47,201 - INFO -  (('127.0.0.1', 50851)) connected.
+2026-03-05 01:16:47,202 - DEBUG -  disconnected.
+2026-03-05 01:17:27,656 - INFO - Anu (('127.0.0.1', 53298)) connected.
+2026-03-05 01:17:36,691 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:17:36,691 - DEBUG - Anu disconnected.
+2026-03-05 01:18:17,302 - INFO - Anu (('127.0.0.1', 53307)) connected.
+2026-03-05 01:18:25,546 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:18:25,546 - DEBUG - Anu disconnected.
+2026-03-05 01:18:54,215 - INFO - Anu (('127.0.0.1', 51611)) connected.
+2026-03-05 01:19:40,371 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:19:40,371 - DEBUG - Anu disconnected.
+2026-03-05 01:23:34,974 - INFO -  (('127.0.0.1', 55707)) connected.
+2026-03-05 01:23:34,974 - DEBUG -  disconnected.
+2026-03-05 01:26:19,041 - INFO - Anu (('127.0.0.1', 60132)) connected.
+2026-03-05 01:26:43,621 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:26:43,621 - DEBUG - Anu disconnected.
+2026-03-05 01:37:22,013 - INFO - Server running on 0.0.0.0:5000
+2026-03-05 01:37:22,013 - INFO - Server listening on 0.0.0.0:5000
+2026-03-05 01:37:32,477 - INFO - Anu (('127.0.0.1', 62260)) connected.
+2026-03-05 01:38:45,659 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:38:45,659 - DEBUG - Anu disconnected.
+2026-03-05 01:38:52,828 - INFO - Anu (('127.0.0.1', 62273)) connected.
+2026-03-05 01:39:02,159 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:39:02,159 - DEBUG - Anu disconnected.
+2026-03-05 01:42:28,975 - INFO - Anu (('127.0.0.1', 57100)) connected.
+2026-03-05 01:42:56,057 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:42:56,058 - DEBUG - Anu disconnected.
+2026-03-05 01:43:39,432 - INFO - Anu (('127.0.0.1', 57118)) connected.
+2026-03-05 01:43:49,708 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 01:43:49,708 - DEBUG - Anu disconnected.
+2026-03-05 02:07:11,357 - INFO - Server running on 0.0.0.0:5000
+2026-03-05 02:07:11,357 - INFO - Server listening on 0.0.0.0:5000
+2026-03-05 02:07:22,881 - INFO - Anu (('127.0.0.1', 60627)) connected.
+2026-03-05 02:07:51,961 - DEBUG - Anu disconnected.
+2026-03-05 19:55:16,037 - INFO - Server running on 0.0.0.0:5000
+2026-03-05 19:55:16,037 - INFO - Server listening on 0.0.0.0:5000
+2026-03-05 19:55:32,037 - INFO - Anu (('127.0.0.1', 56709)) connected.
+2026-03-05 19:56:35,812 - INFO - Ashunto (('127.0.0.1', 56711)) connected.
+2026-03-05 19:57:51,767 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 19:57:51,769 - DEBUG - Ashunto disconnected.
+2026-03-05 19:57:51,824 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 19:57:51,824 - DEBUG - Anu disconnected.
+2026-03-05 21:00:39,471 - INFO - Server running on 0.0.0.0:5000
+2026-03-05 21:00:39,471 - INFO - Server listening on 0.0.0.0:5000
+2026-03-05 21:00:47,029 - INFO - Anu (('127.0.0.1', 57529)) connected.
+2026-03-05 21:01:17,777 - INFO - KIPO (('127.0.0.1', 57531)) connected.
+2026-03-05 21:03:24,478 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:03:24,478 - DEBUG - KIPO disconnected.
+2026-03-05 21:03:26,171 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:03:26,171 - DEBUG - Anu disconnected.
+2026-03-05 21:08:08,856 - INFO - Anu (('127.0.0.1', 53041)) connected.
+2026-03-05 21:09:07,426 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:09:07,427 - DEBUG - Anu disconnected.
+2026-03-05 21:09:59,603 - INFO - Anu (('127.0.0.1', 63271)) connected.
+2026-03-05 21:10:43,231 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:10:43,231 - DEBUG - Anu disconnected.
+2026-03-05 21:11:21,044 - INFO - Anu (('127.0.0.1', 63283)) connected.
+2026-03-05 21:12:21,159 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:12:21,159 - DEBUG - Anu disconnected.
+2026-03-05 21:12:42,571 - INFO - Anu (('127.0.0.1', 63290)) connected.
+2026-03-05 21:13:24,077 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:13:24,078 - DEBUG - Anu disconnected.
+2026-03-05 21:19:48,640 - INFO - Anu (('127.0.0.1', 54372)) connected.
+2026-03-05 21:20:25,172 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:20:25,172 - DEBUG - Anu disconnected.
+2026-03-05 21:33:25,934 - INFO - Anu (('127.0.0.1', 63599)) connected.
+2026-03-05 21:33:53,470 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:33:53,470 - DEBUG - Anu disconnected.
+2026-03-05 21:35:34,232 - INFO - Anu (('127.0.0.1', 52450)) connected.
+2026-03-05 21:35:55,047 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:35:55,048 - DEBUG - Anu disconnected.
+2026-03-05 21:37:41,087 - INFO - Anu (('127.0.0.1', 63732)) connected.
+2026-03-05 21:38:07,306 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:38:07,306 - DEBUG - Anu disconnected.
+2026-03-05 21:41:03,133 - INFO - Anu (('127.0.0.1', 60398)) connected.
+2026-03-05 21:41:40,791 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 21:41:40,791 - DEBUG - Anu disconnected.
+2026-03-05 23:05:10,789 - INFO - Server running on 0.0.0.0:5000
+2026-03-05 23:05:10,789 - INFO - Server listening on 0.0.0.0:5000
+2026-03-05 23:05:20,405 - INFO - Anu (('127.0.0.1', 59285)) connected.
+2026-03-05 23:06:06,764 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 23:06:06,765 - DEBUG - Anu disconnected.
+2026-03-05 23:07:00,494 - INFO - Anu (('127.0.0.1', 64826)) connected.
+2026-03-05 23:07:39,269 - ERROR - Error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-05 23:07:39,269 - DEBUG - Anu disconnected.
